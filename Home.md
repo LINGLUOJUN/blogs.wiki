@@ -6,7 +6,7 @@
 
 ## springboot系列
 
-* [springboot-热加载(一)概念]()
+* [springboot-热加载(一)概念](https://github.com/LINGLUOJUN/blogs/wiki/springboot-%E7%83%AD%E5%8A%A0%E8%BD%BD(%E4%B8%80)%E6%A6%82%E5%BF%B5)
 * [springboot-热加载(二)案例分析]()
 
 > rocketMQ系列
