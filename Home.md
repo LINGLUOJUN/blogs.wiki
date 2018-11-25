@@ -1,3 +1,7 @@
+### 总起
+
+ 博客集主要是对平时学习中遇到的问题的实践记录,以及对一些优秀博客的汇总,如有禁止转载等请与本人联系，特别感谢我艿(艿艿)的支持。
+
 ## spring系列
 
 * [spring-Aware小记](https://github.com/LINGLUOJUN/blogs/wiki/spring-Aware%E6%8E%A5%E5%8F%A3%E5%B0%8F%E8%AE%A1)
