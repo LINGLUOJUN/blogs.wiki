@@ -18,7 +18,7 @@
 
 ## dubbo系列
  
- * [dubbo--invoker(总起篇)]()
+ * [dubbo--invoker(总起篇)](https://github.com/LINGLUOJUN/blogs/wiki/dubbo--invoker(%E6%80%BB%E8%B5%B7%E7%AF%87))
 
 
 ## java基础系列
