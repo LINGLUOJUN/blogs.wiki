@@ -149,6 +149,9 @@ ENTRYPOINT ["java","-Djava.security.egd=file:/dev/./urandom","-jar","/sb-docker-
 
 - 可以用 `docker  images `观察到
 
+   |REPOSITORY|TAG|IMAGE ID|CREATED|SIZE|
+   |---|---|---|---|---|
+    |springboot/sb-docker-example|0.0.1-SNAPSHOT|c2cb3574b74c|18 minutes ago| 121MB|
 
 
 
