@@ -143,7 +143,7 @@ ENTRYPOINT ["java","-Djava.security.egd=file:/dev/./urandom","-jar","/sb-docker-
 
 
 
-     `mvn clean -DskipTests && mvn dockerfile:build`
+     `mvn clean -DskipTests && mvn docker:build`
 
 
 
