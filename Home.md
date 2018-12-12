@@ -14,6 +14,11 @@
 * [springboot-热加载(一)概念](https://github.com/LINGLUOJUN/blogs/wiki/springboot-%E7%83%AD%E5%8A%A0%E8%BD%BD(%E4%B8%80)%E6%A6%82%E5%BF%B5)
 * [springboot-热加载(二)案例分析]()
 
+## mybatis源码系列
+  
+ * [spring+mybatis多数据源(上)之构建工程]()
+ * [spring+mybatis多数据源(下)之AbstractRoutingDataSource分析](https://github.com/LINGLUOJUN/blogs/wiki/spring-mybatis%E5%A4%9A%E6%95%B0%E6%8D%AE%E6%BA%90(%E4%B8%8B)%E4%B9%8BAbstractRoutingDataSource%E5%88%86%E6%9E%90) 
+
 > rocketMQ系列
 
 > kafka系列
