@@ -12,9 +12,10 @@
 
 ####  AbstractRoutingDataSource
 
-`AbstractRoutingDataSource`是`spring`提供的对多数据源支持,在`spring`的`jdbc`中的`AbstractRoutingDataSource`可以让用户实现自定义数据源的选择,`AbstractRoutingDataSource`的关键成员变量如下:
+`AbstractRoutingDataSource` 是 `spring` 提供的对多数据源支持,在 `spring` 的`jdbc`中的`AbstractRoutingDataSource`可以让用户实现自定义数据源的选择,`AbstractRoutingDataSource`的关键成员变量如下:
 
 ```java
+//org.springframework.jdbc.datasource.lookup.AbstractRoutingDataSource
 public abstract class AbstractRoutingDataSource extends AbstractDataSource implements InitializingBean {
     @Nullable
     private Map<Object, Object> targetDataSources;//目标数据源
