@@ -1,9 +1,4 @@
-[spring形式](https://www.cnblogs.com/digdeep/p/4512368.html)
-[参考](https://www.cnblogs.com/java-zhao/p/5413845.html)
-[新版本--待学习](https://github.com/rebysfu/AtomikosDataSource)
-[源码分析](https://juejin.im/entry/58ba32108ac24708f2efc924)
-[源码分析](https://my.oschina.net/thinwonton/blog/2962391)
-[源码分析](https://www.lvbby.com/p/md/18112109555310711d0006)
+
 
 
 #### 概要
@@ -124,6 +119,21 @@ public interface InitializingBean {
 ```
 
 -
+
+### 参考链接
+
+[spring形式](https://www.cnblogs.com/digdeep/p/4512368.html)
+
+[参考](https://www.cnblogs.com/java-zhao/p/5413845.html)
+
+[新版本--待学习](https://github.com/rebysfu/AtomikosDataSource)
+
+[源码分析](https://juejin.im/entry/58ba32108ac24708f2efc924)
+
+[源码分析](https://my.oschina.net/thinwonton/blog/2962391)
+
+[源码分析](https://www.lvbby.com/p/md/18112109555310711d0006)
+
 
 
 
